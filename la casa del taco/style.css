@@ -1,0 +1,46 @@
+.but {  
+    background-color: #ff7a00; /* Naranja fuerte */
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 10px;
+    font-weight: bold;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    font-size: 2rem;
+}
+
+.but:hover {
+    background-color: #e65c00; /* Naranja más oscuro al pasar el mouse */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.fondo {
+    background: #fd7c04;
+}
+
+.cent {
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.card.text-center {
+    background-color: #f3edea;
+}
+
+/* Botón Bootstrap con estilo naranja llamativo */
+.btn.btn-primary {
+    background-color: #ff7a00; /* Igual que .but */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.btn.btn-primary:hover {
+    background-color: #e65c00; /* Igual que .but:hover */
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
